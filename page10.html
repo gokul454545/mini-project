@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Custom Ordering</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<style type="text/tailwindcss">
+    :root {
+      --vegetarian-color: #FB9240;
+    }
+  </style>
+</head>
+<body class="bg-gray-100 font-sans">
+<div class="container mx-auto p-8">
+<header class="flex items-center justify-between mb-8">
+<h1 class="text-4xl font-bold text-gray-800">Custom Ordering</h1>
+<div class="flex items-center space-x-4">
+<span class="text-gray-600">Need Help?</span>
+<button class="bg-orange-500 text-white font-bold py-3 px-6 rounded-full hover:bg-orange-600 transition duration-300">Full Menu</button>
+</div>
+</header>
+<div class="flex gap-8">
+<aside class="w-1/4">
+<div class="bg-[#ECECEC] p-6 rounded-lg shadow-lg">
+<h2 class="text-lg font-semibold text-gray-800 mb-4">Type</h2>
+<div class="space-y-2">
+<button class="w-full text-left bg-orange-500 text-white py-2 px-4 rounded-md">Vegetarian</button>
+<button class="w-full text-left text-gray-600 hover:bg-gray-100 py-2 px-4 rounded-md">Non-Veg</button>
+</div>
+<hr class="my-6"/>
+<h2 class="text-lg font-semibold text-gray-800 mb-4">Main Course</h2>
+<div class="space-y-2">
+<button class="w-full text-left bg-orange-500 text-white py-2 px-4 rounded-md">Starters</button>
+<button class="w-full text-left text-gray-600 hover:bg-gray-100 py-2 px-4 rounded-md">Deserts</button>
+<button class="w-full text-left text-gray-600 hover:bg-gray-100 py-2 px-4 rounded-md">Sweets</button>
+<button class="w-full text-left text-gray-600 hover:bg-gray-100 py-2 px-4 rounded-md">Drinks</button>
+</div>
+<hr class="my-6"/>
+<h2 class="text-lg font-semibold text-gray-800 mb-4">Seasonals</h2>
+<div class="space-y-2">
+<button class="w-full text-left bg-white border border-gray-300 text-gray-600 py-2 px-4 rounded-md hover:bg-gray-100">National</button>
+<button class="w-full text-left bg-white border border-gray-300 text-gray-600 py-2 px-4 rounded-md hover:bg-gray-100">Continental</button>
+</div>
+</div>
+<div class="mt-8 bg-white p-6 rounded-lg shadow-lg text-center">
+<p class="text-gray-500 text-sm">You added</p>
+<p class="text-2xl font-bold text-gray-800">25 Items / Plate</p>
+</div>
+</aside>
+<main class="w-3/4">
+<div class="relative mb-6">
+<span class="material-icons absolute left-4 top-1/2 -translate-y-1/2 text-gray-400">search</span>
+<input class="w-full bg-white border border-gray-300 rounded-lg py-3 pl-12 pr-4 focus:outline-none focus:ring-2 focus:ring-orange-500" placeholder="Search" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-6 mb-6">
+<div class="bg-gray-200 p-8 rounded-lg flex flex-col items-center justify-center text-center h-48">
+<span class="material-icons text-gray-400 text-5xl mb-2">image</span>
+<p class="text-gray-600 font-medium">Customize your Menu</p>
+</div>
+<div class="bg-[var(--vegetarian-color)] p-8 rounded-lg flex flex-col items-center justify-center text-center h-48">
+<span class="material-icons text-white text-5xl mb-2">eco</span>
+<p class="text-white font-bold text-xl">Vegetarian Option</p>
+</div>
+</div>
+<div class="space-y-4">
+<div class="bg-white p-4 rounded-lg shadow-sm flex items-center justify-between">
+<div class="flex items-center">
+<img alt="Chicken 65" class="w-16 h-16 rounded-full mr-4 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQuvYAm_p7BZ7mshBqYbKbwW5UN2zDkirvlOiw4nckd6MvKMH-ircwkNXG2z0gbk1bnq_MABD0jV8cYiyXhv4ClD4mbuqtMniWBRRigaVYaHmXeK9ZtoUgsOca3r8fOlVJRjZW-giTUh_ku12DDd07ya-CUIQNZv4nk8egKHMT0a3DKUrhcZhauknRBoaD0zjUgO46opzt5qVGiXcXk0narHzFVQiXT6qUS_eweLbEEodkvPXBEo-hxJQCDa5UKiVDHk6JJNIAcXhx"/>
+<div>
+<h3 class="font-bold text-lg text-gray-800">Chicken 65</h3>
+<p class="text-gray-500 text-sm">Simply dummy text of the printing and typesetting industry. Lorem Ipsum</p>
+</div>
+</div>
+<button class="text-gray-400 hover:text-orange-500">
+<span class="material-icons text-3xl">add_circle_outline</span>
+</button>
+</div>
+<div class="bg-white p-4 rounded-lg shadow-sm flex items-center justify-between">
+<div class="flex items-center">
+<img alt="Chicken Rice" class="w-16 h-16 rounded-full mr-4 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCku7_MuHT63LgbgLP0-3yk-gGsDdHM_HBrhxBVvYRvsA_NWg7gZqzTB4K23Bw2RResOWq1z7oFF21T-cQRm0dIkZ7lAD2F0u7KiSkb9Czt4pdVYfmJ6_18rv26ltk9qlWiuY-ZS8GCSfKkjEwrHkQtKJXfH78_Mtz1dNIEGmpK4kqzHiv5npyWTDr6cTo75WBRM0sqzAJZpCE5c6tlRQfljYtlSoRylDsGpMbf_2xJv2H981CWIGSNoS1NtulrkkmxX_Z3AJ25uuzh"/>
+<div>
+<h3 class="font-bold text-lg text-gray-800">Chicken Rice</h3>
+<p class="text-gray-500 text-sm">Simply dummy text of the printing and typesetting industry. Lorem Ipsum</p>
+</div>
+</div>
+<button class="text-gray-400 hover:text-orange-500">
+<span class="material-icons text-3xl">add_circle_outline</span>
+</button>
+</div>
+<div class="bg-white p-4 rounded-lg shadow-sm flex items-center justify-between">
+<div class="flex items-center">
+<img alt="Biriyani" class="w-16 h-16 rounded-full mr-4 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6tKH56R9z9t6B_Ma1ywV65ditxl0YifhiNwwhwX6GbfVMA6bWBbdVj2ulylTHAONPqzZ9zlpV8tohul5ASvRdK01kLI5Bk-vAuLW8cwO2qLxN8OXXd_mK3CzayANzKw-Q_krxnIhVMhZNG_he6MFAbSKnk991z6mlpwe3n2cNGawwyE7DIJgRGgQIAkabjfi_LnrJC0ZjejzTVUtdQJLPJMt2ET7T4_oKRHn4UlWTAQHSlpNBmUDxvnB3vKqAeinWjUXMTjfQWiC4"/>
+<div>
+<h3 class="font-bold text-lg text-gray-800">Biriyani</h3>
+<p class="text-gray-500 text-sm">Simply dummy text of the printing and typesetting industry. Lorem Ipsum</p>
+</div>
+</div>
+<button class="text-gray-400 hover:text-orange-500">
+<span class="material-icons text-3xl">add_circle_outline</span>
+</button>
+</div>
+<div class="bg-white p-4 rounded-lg shadow-sm flex items-center justify-between">
+<div class="flex items-center">
+<img alt="Samosa" class="w-16 h-16 rounded-full mr-4 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlPWqkx94cvupD_36zn-15kdaEcQ6fBV_PUN4XAv_YMBW25wxbskw75T5EHxFDqLW9v3D9hNWjqQ-_uZfMoAiz_7Yo7ERKT1HD2GMd_a7qfrHvDNWFSQrD1i2DImKbYnMHQ_9E2hamHonne3_mJs1sAZaWxyFTqVEzCjFXP9Ci-bm2QuBVCIjTyijnLQVig04XdoFM34oOIWQyA7iHvIsjB2oOQMzgCvUtfV68kgw8xiWohD4om2U0g-0BitYfQklJA9_aBcBIpqqW"/>
+<div>
+<h3 class="font-bold text-lg text-gray-800">Samosa</h3>
+<p class="text-gray-500 text-sm">Simply dummy text of the printing and typesetting industry. Lorem Ipsum</p>
+</div>
+</div>
+<button class="text-gray-400 hover:text-orange-500">
+<span class="material-icons text-3xl">add_circle_outline</span>
+</button>
+</div>
+<div class="bg-white p-4 rounded-lg shadow-sm flex items-center justify-between">
+<div class="flex items-center">
+<img alt="Poori" class="w-16 h-16 rounded-full mr-4 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCV3H4mnDwFaYbDg8jIXNXDoEq7gXySiXBGJ_RFB6WOQ5ZwGK0bUjZBsWkmmuVpYZqez6XdhEVWeXUzIWVF8oLakXGkMI0eUDmWkq1okKJoY70hGjWsce4XGFMPGInF6-_rAteMbYPhTHDPAvcl69DgvJ6tksAycJkwU8gNDIRLk52tcMqrWeBdpCFmzC_Rkh93FonQ_ngRSjqpqvyU_xQr-UXJt9d5uG_rFoPhT2hQHdaEoKab8xPO0Rt1YJuYY8V5dd-H3RWPVn4K"/>
+<div>
+<h3 class="font-bold text-lg text-gray-800">Poori</h3>
+<p class="text-gray-500 text-sm">Simply dummy text of the printing and typesetting industry. Lorem Ipsum</p>
+</div>
+</div>
+<button class="text-gray-400 hover:text-orange-500">
+<span class="material-icons text-3xl">add_circle_outline</span>
+</button>
+</div>
+<div class="bg-white p-4 rounded-lg shadow-sm flex items-center justify-between">
+<div class="flex items-center">
+<img alt="Vada" class="w-16 h-16 rounded-full mr-4 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxVHiObKYKAhjGoseH9F-nzTEECXjI2Rf1bDpowjvMCQS3LtxTpdnW0A50Mn9ZOpwZTGj0LjtLlGB-_yt6WPz_bdN7WyOvGetRCXVsGkU3fdHADxFdqpCkeOnpVPx2eC0UDIbKdhfMPiIQqoVPwEVc5gyt1C7J6C_bRCR1jn3ntLW7xrUzc9Xu0zVSsNbs8hvZLIeS73eZTE0jXir68YtZFSqgf6Ih-iny3xV5tZ8xsHSiI-yePqe5wAFu73YqWNkS8SeElGy50aoQ"/>
+<div>
+<h3 class="font-bold text-lg text-gray-800">Vada</h3>
+<p class="text-gray-500 text-sm">Simply dummy text of the printing and typesetting industry. Lorem Ipsum</p>
+</div>
+</div>
+<button class="text-gray-400 hover:text-orange-500">
+<span class="material-icons text-3xl">add_circle_outline</span>
+</button>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

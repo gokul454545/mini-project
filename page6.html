@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Radha Decorators</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        :root {
+            --outline-color: #FB9240;
+            --box-bg-color: #FEF8ED;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .main-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+<div class="main-container p-8">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<div class="lg:col-span-2">
+<div class="relative rounded-lg overflow-hidden">
+<img alt="Wedding stage decoration" class="w-full h-auto object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBS7xKsfCodaMl6WctL0vFeJ4uI0Q0KE2CksPl82hsay-b1m3P3u-Tl7iiLX88PSsWFOPtAZWir5lb-lapAlCfqeuUmIQSZls0QYyX2IzFFyyi35l895mOCb2MgFbToecTJETaNNVs0POetW3sUGOI0P56Sz4M2fLXlegTzP3FDC8rA_-y_Tc73GR6X7PUtR7uUgqQmLP5NsCzyRXYEmQUUlO075BxgTrt_FCU2r-MkvKEhIIIvIxp025v4mwIYPEmgDybzARL1sEqJ"/>
+<div class="absolute top-4 left-4">
+<button class="bg-white rounded-full p-2 shadow-md">
+<span class="material-icons text-gray-800">arrow_back</span>
+</button>
+</div>
+<div class="absolute top-4 right-4">
+<button class="bg-white rounded-full p-2 shadow-md">
+<span class="material-icons text-gray-800">favorite_border</span>
+</button>
+</div>
+<div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex space-x-2">
+<span class="block w-2 h-2 bg-white rounded-full"></span>
+<span class="block w-2 h-2 bg-white opacity-50 rounded-full"></span>
+<span class="block w-2 h-2 bg-white opacity-50 rounded-full"></span>
+<span class="block w-2 h-2 bg-white opacity-50 rounded-full"></span>
+</div>
+<div class="absolute bottom-4 right-4 bg-black bg-opacity-50 text-white text-sm px-3 py-1 rounded-full flex items-center">
+                        See all analytics <span class="material-icons text-sm ml-1">arrow_forward_ios</span>
+</div>
+</div>
+<div class="mt-8">
+<div class="flex justify-between items-center">
+<h1 class="text-3xl font-bold text-gray-800">Radha Decorators</h1>
+<button class="p-2 rounded-full hover:bg-gray-100">
+<span class="material-icons text-gray-600">share</span>
+</button>
+</div>
+<div class="flex items-center mt-2 text-gray-600">
+<span class="material-icons text-yellow-500 text-base">star</span>
+<span class="ml-1 font-semibold">4.3</span>
+<span class="ml-4 flex items-center"><span class="material-icons text-base mr-2">location_on</span>TSA Khan Street ,Opp Adam Market Bus Stop,Triplicane High Rood ,600005</span>
+</div>
+</div>
+<div class="mt-8 bg-white p-6 rounded-lg shadow-sm">
+<h2 class="text-xl font-semibold text-gray-800 mb-4">Stage Size</h2>
+<div class="flex space-x-4">
+<button class="px-4 py-2 text-sm font-medium text-gray-700 bg-gray-100 rounded-lg">5*7 Feet</button>
+<button class="px-4 py-2 text-sm font-medium text-gray-700 bg-gray-100 rounded-lg">8*12 Feet</button>
+<button class="px-4 py-2 text-sm font-medium text-white bg-orange-500 rounded-lg">13*20 Feet</button>
+</div>
+</div>
+<div class="mt-8 bg-white p-6 rounded-lg shadow-sm">
+<h2 class="text-xl font-semibold text-gray-800 mb-4">Select Designs</h2>
+<div class="flex items-center justify-center w-24 h-24 border-2 border-dashed border-gray-300 rounded-lg cursor-pointer hover:bg-gray-100">
+<span class="material-icons text-gray-400 text-4xl">add</span>
+</div>
+</div>
+<div class="mt-8">
+<h2 class="text-2xl font-semibold text-gray-800 mb-4">Recent Works</h2>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+<img alt="Recent work sample 1" class="rounded-lg object-cover w-full h-40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRxCXKUBTLUhDlJixgusyurNJIthZ3e0N3itUxOMWSFpNdrA4OVsJ8Tyv3e2lh_v2jFeZa725i0npH9y3RIpU8wMoxeXMEtH144clM47_0Zf4Zj-2aUaB1sGnB2FwIOx7SYtq8UnT5BPWDk0n74D1QJ78NiAtyK4B-6oVcra1ag6bmOFAOIau0drRgPbktCXYR-2cRyT7bpiHOjcV4iY2wJShsoYk2WUveqqPI5beYtIpSwmZ6bqH7xv1xwKfRJA_4FTaEOMj1-MHY"/>
+<img alt="Recent work sample 2" class="rounded-lg object-cover w-full h-40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIUOV2BLqMeNM2E780htFTY3gRkLjVA8doCkmQqjw7nOFV61dPjYqC6Ju0qp-FnZvg2yVSugIdoGxameoM-_MSs7xYeG1XtcJJUKp3qjQk_WWrHbWZChM5_W_ORQTz3vZ64h2-dMjj3B0bfI4ALGe5L-3toZ8yzHp-vfKL4tvz_zYBlILJBVR8wEjXMXbILKFvZcZNUPeslnqUZIovPb3BTpCWFBotk_7IJ6Xon3_ELGSE3SpWiggPHlShc3NyMsfYOZcoLJHajU90"/>
+<img alt="Recent work sample 3" class="rounded-lg object-cover w-full h-40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhO0v9PlitnOpn5wZ6BBKQJWD5drs3XrhoGZwyw6-DMgvw72da0FWKjBYaDC4HILVIaS3YgnJXGHaugHROKebczKPIlzTrGzOz05TZVyWFC-m1OJgkhl0QCyjxdDNHLzPA8pNuOY_9L37CcXd-uI_V8F8enXMb1m-N_j2IaTXvvkXET-YpqH4yiT_4JZ9HbNQLDAhRhF0dzg7XuX1t0C8tabL019q-6jRhjOk8TUhp76JBuQund86FcLkO0Y5Jw__2J_sbDMbC1Gt6"/>
+</div>
+</div>
+<div class="mt-8">
+<h2 class="text-2xl font-semibold text-gray-800 mb-4">Facilities</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="bg-[var(--box-bg-color)] p-4 rounded-lg shadow-sm flex flex-col items-center justify-center text-center border border-[var(--outline-color)]">
+<span class="material-icons text-orange-500 text-3xl">deck</span>
+<span class="mt-2 text-sm text-gray-600">Royal Wedding</span>
+</div>
+<div class="bg-[var(--box-bg-color)] p-4 rounded-lg shadow-sm flex flex-col items-center justify-center text-center border border-[var(--outline-color)]">
+<span class="material-icons text-orange-500 text-3xl">business</span>
+<span class="mt-2 text-sm text-gray-600">Hotel Decoration</span>
+</div>
+<div class="bg-[var(--box-bg-color)] p-4 rounded-lg shadow-sm flex flex-col items-center justify-center text-center border border-[var(--outline-color)]">
+<span class="material-icons text-orange-500 text-3xl">cake</span>
+<span class="mt-2 text-sm text-gray-600">Church &amp; Candles</span>
+</div>
+<div class="bg-[var(--box-bg-color)] p-4 rounded-lg shadow-sm flex flex-col items-center justify-center text-center border border-[var(--outline-color)]">
+<span class="material-icons text-orange-500 text-3xl">celebration</span>
+<span class="mt-2 text-sm text-gray-600">Birthday</span>
+</div>
+<div class="bg-[var(--box-bg-color)] p-4 rounded-lg shadow-sm flex flex-col items-center justify-center text-center border border-[var(--outline-color)]">
+<span class="material-icons text-orange-500 text-3xl">lightbulb</span>
+<span class="mt-2 text-sm text-gray-600">Lighting</span>
+</div>
+<div class="bg-[var(--box-bg-color)] p-4 rounded-lg shadow-sm flex flex-col items-center justify-center text-center border border-[var(--outline-color)]">
+<span class="material-icons text-orange-500 text-3xl">sentiment_satisfied</span>
+<span class="mt-2 text-sm text-gray-600">Creativity</span>
+</div>
+<div class="bg-[var(--box-bg-color)] p-4 rounded-lg shadow-sm flex flex-col items-center justify-center text-center border border-[var(--outline-color)]">
+<span class="material-icons text-orange-500 text-3xl">construction</span>
+<span class="mt-2 text-sm text-gray-600">Traditional</span>
+</div>
+<div class="bg-[var(--box-bg-color)] p-4 rounded-lg shadow-sm flex flex-col items-center justify-center text-center border border-[var(--outline-color)]">
+<span class="material-icons text-orange-500 text-3xl">palette</span>
+<span class="mt-2 text-sm text-gray-600">Custom Designs</span>
+</div>
+</div>
+</div>
+<div class="mt-8">
+<h2 class="text-2xl font-semibold text-gray-800 mb-4">User Reviews</h2>
+<div class="bg-white p-6 rounded-lg shadow-sm">
+<div class="flex items-center mb-4">
+<img alt="EzyNest logo" class="w-10 h-10 mr-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTrKdTXI5UDE3lQ_C4Yc9jTyh_baCWQeCLRjDgUsD0pUefBqeS9XSvvVJDq27-CgODtW2gz8bVP8Bu-HpIv-twVrMNF5E-0xsTe610f4sF6Lw-kZIaZDyKl0mN2Zb1WVW-w4iNWExWHtmccLb3kVopk-n7-y5RIQpsweLq6zRLoAolQkm5AuQT6Bt4f1i_Q1Mee_npRGJecJ-SPOI3NmNtWgT-ph24oDS3OXIseTVsuQrfNq6aWGO8Sorf8FXXLwdgQscc284yVtU4"/>
+<div>
+<p class="font-semibold text-gray-800">EzyNest</p>
+<p class="text-sm text-gray-500">5477 Ratings</p>
+</div>
+</div>
+<div class="bg-orange-50 p-4 rounded-lg">
+<h3 class="font-semibold text-orange-600 mb-4 flex items-center">Customer Impression <span class="material-icons text-sm ml-2">arrow_forward</span></h3>
+<div class="space-y-4">
+<div class="flex items-start">
+<span class="material-icons text-orange-500 mr-3 mt-1">local_fire_department</span>
+<p class="text-sm text-gray-700">Many guests enjoyed the Location Convenience for travelers.</p>
+</div>
+<div class="flex items-start">
+<span class="material-icons text-orange-500 mr-3 mt-1">local_fire_department</span>
+<p class="text-sm text-gray-700">Many guests enjoyed the Location Convenience for travelers.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-1">
+<div class="sticky top-8 bg-white p-6 rounded-lg shadow-md">
+<div class="flex justify-between items-baseline mb-6">
+<p class="text-lg font-semibold text-gray-700">Amount</p>
+<p class="text-2xl font-bold text-gray-900">$ 32700<span class="text-base font-normal text-gray-500">/day</span></p>
+</div>
+<button class="w-full bg-orange-500 text-white font-semibold py-3 rounded-lg hover:bg-orange-600 transition duration-300">Book Now</button>
+</div>
+<div class="mt-8">
+<div class="flex justify-between items-center mb-4">
+<h2 class="text-2xl font-semibold text-gray-800">Similar</h2>
+<button class="text-orange-500 font-semibold flex items-center">See all <span class="material-icons text-lg">arrow_forward</span></button>
+</div>
+<div class="space-y-4">
+<div class="flex bg-white p-4 rounded-lg shadow-sm">
+<img alt="Similar decorator 1" class="w-24 h-24 rounded-lg object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAx5XNNWa_YN4ePv4tPXeRHVxh_CY3fJqEk6i-WUOOF74W_Uvx_lf5E-SdF0O0fWUIbKu7SW6P73ynFp_WWLQ2xW8g05V8AVSE4ZVjUQWdGSGbRqHqDaySbrA3ix8oCPkvMWtYfdSvZZ8oQDDZ7OlXfEt3zM4KkWlY6i7hySQnG4LKV61JrPEknxpppF1V9lAhSXmb16HVXP0-T0ZbPnkc-Ok3GuykmVYMX00Sqd_YjX_xGMefPPFjhEVPOokTV-G-jc8LwXLMgA3aK"/>
+<div class="ml-4">
+<h3 class="font-semibold text-gray-800">Happy Events Co.</h3>
+<p class="text-sm text-gray-500">Decorators</p>
+<div class="flex items-center mt-2">
+<span class="material-icons text-yellow-500 text-sm">star</span>
+<span class="text-sm text-gray-600 ml-1">4.7</span>
+<span class="text-sm text-gray-400 ml-2">(100+ ratings)</span>
+</div>
+</div>
+</div>
+<div class="flex bg-white p-4 rounded-lg shadow-sm">
+<img alt="Similar decorator 2" class="w-24 h-24 rounded-lg object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC42dlBe1eo0xok2CzRcR8LBoj1_HCR9kyvSxXmD4AkOyZ7aGeGVBWOwpJiH4dAWXcu_uqk45d8w1ABw0p1zRbnOCw5MA2ltcZlWR2iygBBArs1Vkb23kGcfxfx1e7y6V_QVpBH6Qu32TSjz9oSHMo1oWO4Xk-hVfeQqoKeaNqMG4wB6tyD3cV3AZ5V7kyILdY4hkWyQn2fI_lXIwugyEk35499DWM3LVpFrAUsqXKUPT3GybPAqaM_zC_bx_85-rl4aawt1OmUQKav"/>
+<div class="ml-4">
+<h3 class="font-semibold text-gray-800">Happy Events Co.</h3>
+<p class="text-sm text-gray-500">Wedding Planners</p>
+<div class="flex items-center mt-2">
+<span class="material-icons text-yellow-500 text-sm">star</span>
+<span class="text-sm text-gray-600 ml-1">4.7</span>
+<span class="text-sm text-gray-400 ml-2">(100+ ratings)</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>

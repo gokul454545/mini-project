@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Venues</title>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<header class="flex justify-between items-center mb-8">
+<h1 class="text-4xl font-bold text-gray-800">Venues</h1>
+</header>
+<div class="flex items-center mb-10 bg-white p-4 rounded-full shadow-md">
+<div class="relative flex-grow">
+<span class="material-icons absolute left-4 top-1/2 -translate-y-1/2 text-gray-400">search</span>
+<input class="pl-12 pr-4 py-3 w-full border-0 rounded-full focus:ring-0" placeholder="Search" type="text"/>
+</div>
+<button class="ml-4 p-3 bg-white rounded-full shadow-inner">
+<span class="material-icons text-gray-600">location_on</span>
+</button>
+</div>
+<section class="mb-12">
+<div class="flex justify-between items-center mb-6">
+<h2 class="text-2xl font-semibold text-gray-800">Most Popular</h2>
+<a class="text-blue-600 font-semibold hover:underline" href="#">See All</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+<div class="relative rounded-2xl overflow-hidden shadow-lg group">
+<img alt="Astra Grand Hotel" class="w-full h-80 object-cover transform group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDweouJgYMmrcPkpU8MQrme6j6WhvwYMLHhEyUhaonw21r5fx8OMggEyertfRK8J8N59oHJx9KeDJOaveElg3AQ_Drb5WJkgGTChGfy1BMCr2HMt3MoiHzPT_WhfK_QEXIgct2aLyrfq4VrD0rbU2Fa263Q4LUTkEyxSh2XmpcReqwCIuvSy6m6eoIPFEtI5wnCga8pauqH0LFBi3D4hbsrjDC8qX9Gz_-bJgd6fUeGcO3zqbAYeVsngxmo6HlbEg3lrSZg-f3VENJj"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 text-white">
+<h3 class="text-xl font-bold">Astra Grand Hotel</h3>
+<p class="text-sm opacity-90">New York, NY</p>
+</div>
+<button class="absolute top-4 right-4 bg-white/30 backdrop-blur-sm p-2 rounded-full text-white">
+<span class="material-icons">favorite_border</span>
+</button>
+</div>
+<div class="relative rounded-2xl overflow-hidden shadow-lg group">
+<img alt="The Horizon Retreat" class="w-full h-80 object-cover transform group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAo4Oxvx7Xyz1CkSqpAAe5duknDOaqluZw4ely_rpgiqHKPV5qhLgIIGrnH9r-eT7xVz_oy5rX8HkxkNvAHbd-YE2PjvHTv0lRtlydC8q-gwqhIzrORkcevDFcN37QWmbX003-MKoe-XtLc5881ffMd0wFKl6at-T6ecpJFQ2J5GZ2fYGnvzE0iNjnkrXBGnpk3te0B1qlzdGsZD-_ccEzax5Vs-MMOIy5pnad_K2_F2MRS55Qn6GzGgWw5ctG_qLGPDblCvfXGcdqw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 text-white">
+<h3 class="text-xl font-bold">The Horizon Retreat</h3>
+<p class="text-sm opacity-90">Los Angeles, CA</p>
+</div>
+<button class="absolute top-4 right-4 bg-white p-2 rounded-full text-red-500">
+<span class="material-icons">favorite</span>
+</button>
+</div>
+<div class="relative rounded-2xl overflow-hidden shadow-lg group">
+<img alt="Ocean View Resort" class="w-full h-80 object-cover transform group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAjYOe6V4nlm-kgqgQcAYlqj5SLAq6BsuKwd4a9dwUylwQmgEcQABsxCUZk-4V7LqvfimBLvfb7vA9Vzc53m8gHbNwqr5P1PFV9_x-TJ2qEWQgZZNL2rQnYU97CxwlveygkoeRL3dkf5IF4NvwioQ2Ihe60jHqHQwb-4isKtzsUcKUJ2qqrd4TRsRXXgyQmAA2K63vYQ9sRkpqZfseH9D5l9UikgLkw3AOM-RiSDRWge0WqvB2iou4GyaDb0zJUhhphgFpNShxUUUS"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 text-white">
+<h3 class="text-xl font-bold">Ocean View Resort</h3>
+<p class="text-sm opacity-90">Miami, FL</p>
+</div>
+<button class="absolute top-4 right-4 bg-white/30 backdrop-blur-sm p-2 rounded-full text-white">
+<span class="material-icons">favorite_border</span>
+</button>
+</div>
+<div class="hidden xl:block relative rounded-2xl overflow-hidden shadow-lg group">
+<img alt="Mountain Lodge" class="w-full h-80 object-cover transform group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXsrAFZ7WaHwjl5I0OtdFD0FF9XUp1NHvmvisGdHEkDU6Anx7egeXKFiJ2blJwUgtFzFH74eyrgSnv5yL8qDg-si2h3CWmK1IgoR997VIJQjRW77cU5glJ7aU7arvFA1kn0OxtUVRLkC0SZUIu0i801FakCdI12PT0lDavvnrg2uRRdSbpkX2ktpN7aYzKIH-xzZkyIC3II6DEQyXZCwsyjlSEKVVAIjZshU2hMPRsWyL6BC6IAwwUhGTRbbhgn_2aNu8F_5EkWwiZ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 text-white">
+<h3 class="text-xl font-bold">Mountain Lodge</h3>
+<p class="text-sm opacity-90">Aspen, CO</p>
+</div>
+<button class="absolute top-4 right-4 bg-white/30 backdrop-blur-sm p-2 rounded-full text-white">
+<span class="material-icons">favorite_border</span>
+</button>
+</div>
+</div>
+</section>
+<section>
+<div class="flex justify-between items-center mb-6">
+<h2 class="text-2xl font-semibold text-gray-800">Recommended for you</h2>
+<div class="flex space-x-2">
+<button class="px-6 py-3 bg-blue-600 text-white rounded-full font-semibold flex items-center shadow-md">All</button>
+<button class="px-6 py-3 bg-gray-200 text-gray-700 rounded-full font-semibold flex items-center space-x-2 hover:bg-gray-300 transition-colors">
+<span class="material-icons text-lg">villa</span>
+<span>Villas</span>
+</button>
+<button class="px-6 py-3 bg-gray-200 text-gray-700 rounded-full font-semibold flex items-center space-x-2 hover:bg-gray-300 transition-colors">
+<span class="material-icons text-lg">apartment</span>
+<span>Hotels</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+<div class="bg-white rounded-2xl overflow-hidden shadow-lg group">
+<img alt="Taj Hotel" class="w-full h-56 object-cover transform group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLL6leacFNXEpActH6ckgnLzm4NPqrQ2dRT7vBCwS4CPS7vf2JmDnv6JPEMVcdVEtHav0dlPpLz_C5B8TIm75D6m6G9m3PXtRG5tfBXu4eCAwoR9Aar24-hrGTKVu4AXnrXBQVP4wXHPKiHYcrMT5Udcx2Jnw-IOouoTuCrCQbMonlxs3h30OQ3iYFuJF8SJWY_xDLQQNsdA8UBD0KIVV6BMI5F8p39p-viEMo3c4vSx3468Pe_jfeb1EXQib4mrXT6LwOedxJ0q3W"/>
+<div class="p-5">
+<h3 class="text-lg font-bold text-gray-800">Taj Hotel</h3>
+<p class="text-sm text-gray-500 mb-2">Bangalore - Chennai</p>
+<div class="flex items-center">
+<span class="material-icons text-yellow-500 text-lg">star</span>
+<span class="ml-1 font-semibold text-gray-700">4.7</span>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-2xl overflow-hidden shadow-lg group">
+<img alt="Taj Hotel" class="w-full h-56 object-cover transform group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsqa3W3bvAh5JK9m54s2ksbuJqC5IeSpBV_VpCy4V8Nv06E2b1WCS4uh6BzuXIzPot_AsKdwqlRYYINH9ONGDbsgaiAacxqQdvjvK-4z0uqkCqyCKnSqPJeXDN8LjknGln2e15CPKBzVTR4mS8Q8A0IYpoR5lf790_6Z3zBfsb3mViXbrEym3_g83EVGTLLCsozo_bW9hQDPdey-Ql5nIJl_04th84ZdWJzfpFQlwxGVUKSVRrxdMJeHPoGoanIooWsNdoHvegqP1F"/>
+<div class="p-5">
+<h3 class="text-lg font-bold text-gray-800">Taj Hotel</h3>
+<p class="text-sm text-gray-500 mb-2">Bangalore - Chennai</p>
+<div class="flex items-center">
+<span class="material-icons text-yellow-500 text-lg">star</span>
+<span class="ml-1 font-semibold text-gray-700">4.7</span>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-2xl overflow-hidden shadow-lg group">
+<img alt="Taj Hotel" class="w-full h-56 object-cover transform group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7JA9fUge_sR78tcqYO7EKtHygZRdqQ7mJelDTzY2wKh3EIt6lb85w5b_IEIw_RWPqy7nknpGli1s7o1UzB1oTowrdyARezuPf9XeTtUXZLSBk0WiLN6uE3Nn6O8HLO7wHf4c-EcDrT_13TGIZ2FSRb8DLsS93wKcW0iZZQiIsmAZ7G3FJqlphF0svuGZrLRwpvNuuuYPDOgeDJhkWy8NKHJslBxyJk1j0tDaKJ6ezrzSj0kofRKh2l773SAmUFW7mdYOhYuh3zItY"/>
+<div class="p-5">
+<h3 class="text-lg font-bold text-gray-800">Taj Hotel</h3>
+<p class="text-sm text-gray-500 mb-2">Bangalore - Chennai</p>
+<div class="flex items-center">
+<span class="material-icons text-yellow-500 text-lg">star</span>
+<span class="ml-1 font-semibold text-gray-700">4.7</span>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-2xl overflow-hidden shadow-lg group">
+<img alt="Taj Hotel" class="w-full h-56 object-cover transform group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1Zl9tzqn0o_Ygjqs6Ja9yDxy4L4V_tqnZ_YYFLp3zkbEyfgzHboI1_NUcK5_ziHQTK8y2-eoSCG0csa9aYjPb0W-x7KXWDWFnPD_as4qvJK_5YFiMCoudOCsUmDoKsOoccK-hE_3_8mHDREMdHMsjMXQ4EtGW9Uaoa3Ut9TfJuBBetg28QNJIIkBjRpwKC5tX10IfXEHCY-P1TaxjE3rcgLDWO3gNkmOdLgS2mETcgqf2qX3P09zW99TCJSIpsUqeijrf3H9bqFQT"/>
+<div class="p-5">
+<h3 class="text-lg font-bold text-gray-800">Taj Hotel</h3>
+<p class="text-sm text-gray-500 mb-2">Bangalore - Chennai</p>
+<div class="flex items-center">
+<span class="material-icons text-yellow-500 text-lg">star</span>
+<span class="ml-1 font-semibold text-gray-700">4.7</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+
+</body></html>
